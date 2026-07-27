@@ -10,7 +10,7 @@ export const company = {
   tagline: 'Trust The Best',
   location: 'Bangalore, Karnataka',
   regions: ['Karnataka', 'Tamil Nadu', 'Andhra Pradesh', 'Telangana', 'Kerala'],
-  email: 'hello@ttcs.in',
+  email: 'management@ttcs.in',
   phone: '+91 9342810006',
 }
 
