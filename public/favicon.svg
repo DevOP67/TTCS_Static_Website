@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <pattern id="ttcs-stripes" patternUnits="userSpaceOnUse" width="8" height="8" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#ddb864" />
+      <rect width="4" height="8" fill="#24406b" />
+    </pattern>
+  </defs>
+  <rect x="12" y="12" width="76" height="76" rx="12" transform="rotate(45 50 50)" fill="url(#ttcs-stripes)" stroke="#ddb864" stroke-width="2" />
+  <rect x="25" y="25" width="50" height="50" rx="9" transform="rotate(45 50 50)" fill="#ddb864" />
+  <text x="50" y="63" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="38" fill="#1e3660">T</text>
+</svg>
